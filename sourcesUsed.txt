@@ -1,0 +1,10 @@
+//disclaimer! if some of the actual text of the pages reads oddly at all, 
+it is most likely as i used some help from ai when i thought i needed sentences
+to fluffen out more, though in terms of code i mostly used tutorials such
+as the ones below, ai minimamly; only for problem-solving or nudging
+in the right direction if i was completely and
+utterly stuck.
+
+//source for introSection (site header) dissapearing/reappaering
+https://www.w3schools.com/howto/howto_js_navbar_hide_scroll.asp
+
